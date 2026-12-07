@@ -1,0 +1,21 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "red",
+        "model": { "type": "minecraft:model", "model": "r3dmenu:item/lapis_red" }
+      },
+      {
+        "when": "orange",
+        "model": { "type": "minecraft:model", "model": "r3dmenu:item/lapis_orange" }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/lapis_lazuli"
+    }
+  }
+}

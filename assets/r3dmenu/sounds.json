@@ -1,0 +1,12 @@
+{
+  "ding": {
+    "sounds": [
+      "r3dmenu:ding"
+    ]
+  },
+  "intro": {
+    "sounds": [
+      "r3dmenu:intro"
+    ]
+  }
+}
